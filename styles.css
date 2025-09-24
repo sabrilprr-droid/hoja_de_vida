@@ -1,0 +1,27 @@
+img{
+    width: 100px;
+    border-radius: 20%;
+    box-shadow: 4 8px 16px rgb(red,red,red); 
+    
+    }
+h1{
+    text-align: center;
+    text-transform: uppercase;
+    font-size:medium;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: blueviolet;
+}
+p{
+    text-align: center;
+}
+
+.estudio{
+    font-family: 'Times New Roman', Times, serif;
+    color: chocolate;
+}
+.expe{
+    box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+}
+#nombre {
+    background-color: brown;
+}
